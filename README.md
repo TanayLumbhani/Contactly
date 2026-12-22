@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="screenshots/contactly-banner.png" alt="Contactly - Your connections. Organized." width="100%">
+</p>
+
+
 # Contactly – Contact Management Application
 
 <p align="center">
