@@ -166,16 +166,21 @@ Each contact contains:
 | createdAt | Date    | Creation timestamp    |
 | updatedAt | Date    | Last update timestamp |
 
+
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Dashboard
+![Contactly Dashboard](screenshots/dashboard.png)
 
-Suggested screenshots:
+### All Contacts
+![All Contacts](screenshots/all-contacts.png)
 
-- Dashboard
-- All Contacts
-- Favorites
-- Settings
+### Favorites
+![Favorites](screenshots/favorites.png)
+
+### Settings
+![Settings](screenshots/settings.png)
+
 
 ## Learning Outcomes
 
